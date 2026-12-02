@@ -13,7 +13,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const themeToggle = document.getElementById('themeToggle');
     const themeIcon = document.getElementById('themeIcon');
     
-    // Cek apakah pengguna sebelumnya sudah memilih mode gelap
     const savedTheme = localStorage.getItem('theme');
     if (savedTheme === 'dark') {
         document.body.classList.add('dark-mode');
@@ -52,13 +51,13 @@ document.addEventListener('DOMContentLoaded', () => {
             about_title: "Tentang Saya",
             about_desc: "Saya adalah siswa Konsentrasi Keahlian Rekayasa Perangkat Lunak (PPLG) di SMK Krian 1 Sidoarjo. Memiliki minat tinggi dalam pemrograman front-end, perancangan antarmuka pengguna (UI/UX), serta eksplorasi teknologi web terbaru.",
             skills_title: "Keahlian & Teknologi",
-            skill_1_title: "HTML5 introduction",
+            skill_1_title: "HTML5 Semantik",
             skill_1_desc: "Struktur halaman web yang rapi dan sesuai standar W3C.",
             skill_2_title: "CSS3 & Responsif",
             skill_2_desc: "Layouting menggunakan Flexbox/Grid serta desain ramah seluler.",
             skill_3_title: "JavaScript Dasar",
-            nav_skills: "Proyek Pilihan",
             skill_3_desc: "Manipulasi DOM, validasi form, dan interaktivitas antarmuka.",
+            projects_title: "Proyek Pilihan",
             certs_title: "Sertifikat & Lisensi Online",
             cert_issuer: "Penerbit:",
             cert_date: "Diterbitkan:",
@@ -88,13 +87,13 @@ document.addEventListener('DOMContentLoaded', () => {
             about_title: "About Me",
             about_desc: "I am a Software Engineering (PPLG) student at SMK Krian 1 Sidoarjo. I have a strong interest in front-end programming, UI/UX design, and exploring the latest web technologies.",
             skills_title: "Skills & Technology",
-            skill_1_title: "Introduction HTML5",
+            skill_1_title: "Semantic HTML5",
             skill_1_desc: "Neat web page structure compliant with W3C standards.",
             skill_2_title: "Responsive CSS3",
             skill_2_desc: "Layouting using Flexbox/Grid and mobile-friendly design.",
             skill_3_title: "Basic JavaScript",
             skill_3_desc: "DOM manipulation, form validation, and interface interactivity.",
-            nav_skills: "elective project",
+            projects_title: "Featured Projects",
             certs_title: "Online Certificates & Licenses",
             cert_issuer: "Issuer:",
             cert_date: "Issued:",
@@ -122,7 +121,6 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
-        // Terjemahkan teks biasa
         const elements = document.querySelectorAll('[data-i18n]');
         elements.forEach(el => {
             const key = el.getAttribute('data-i18n');
@@ -131,7 +129,6 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
-        // Terjemahkan placeholder pada form
         const placeholders = document.querySelectorAll('[data-i18n-placeholder]');
         placeholders.forEach(el => {
             const key = el.getAttribute('data-i18n-placeholder');
@@ -165,7 +162,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
             let isValid = true;
 
-            // Bersihkan pesan error sebelumnya
             errorNama.textContent = '';
             errorEmail.textContent = '';
             errorPesan.textContent = '';
